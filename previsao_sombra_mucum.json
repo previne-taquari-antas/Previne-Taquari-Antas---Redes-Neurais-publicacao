@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T15:01:54",
+ "gerado_em": "2026-12-12T15:09:23",
  "aviso": "SOMBRA EXPERIMENTAL — não publicado no site; não é alerta oficial.",
  "contrato": "assets\\data\\mucum_modelos_sombra.json",
  "alvo": "86510000",
@@ -64,7 +64,7 @@
     "hora_alvo": "2026-12-12T18:00",
     "nivel_base_cm": 273.0,
     "nivel_previsto_cm": 241.4,
-    "antecedencia_efetiva_h": 2.97,
+    "antecedencia_efetiva_h": 2.84,
     "faixa_incerteza": {
      "min_cm": 191,
      "max_cm": 292,
@@ -87,7 +87,7 @@
      "hora_alvo": "2026-12-12T18:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 237.3,
-     "antecedencia_efetiva_h": 2.97,
+     "antecedencia_efetiva_h": 2.84,
      "faixa_incerteza": {
       "min_cm": 186,
       "max_cm": 289,
@@ -108,7 +108,7 @@
      "hora_alvo": "2026-12-12T18:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 253.0,
-     "antecedencia_efetiva_h": 2.97,
+     "antecedencia_efetiva_h": 2.84,
      "faixa_incerteza": {
       "min_cm": 184,
       "max_cm": 322,
@@ -129,7 +129,7 @@
      "hora_alvo": "2026-12-12T18:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 221.4,
-     "antecedencia_efetiva_h": 2.97,
+     "antecedencia_efetiva_h": 2.84,
      "faixa_incerteza": {
       "min_cm": 183,
       "max_cm": 260,
@@ -169,7 +169,7 @@
      "hora_alvo": "2026-12-12T18:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 241.4,
-     "antecedencia_efetiva_h": 2.97,
+     "antecedencia_efetiva_h": 2.84,
      "faixa_incerteza": {
       "min_cm": 191,
       "max_cm": 292,
@@ -189,7 +189,7 @@
      "hora_alvo": "2026-12-12T18:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 235.2,
-     "antecedencia_efetiva_h": 2.97,
+     "antecedencia_efetiva_h": 2.84,
      "status": "ok",
      "disponivel": true
     },
@@ -203,7 +203,7 @@
      "hora_alvo": "2026-12-12T18:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 249.0,
-     "antecedencia_efetiva_h": 2.97,
+     "antecedencia_efetiva_h": 2.84,
      "status": "ok",
      "disponivel": true
     },
@@ -231,7 +231,7 @@
      "hora_alvo": "2026-12-12T18:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 242.2,
-     "antecedencia_efetiva_h": 2.97,
+     "antecedencia_efetiva_h": 2.84,
      "faixa_incerteza": {
       "min_cm": 193,
       "max_cm": 292,
@@ -251,7 +251,7 @@
      "hora_alvo": "2026-12-12T18:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 236.6,
-     "antecedencia_efetiva_h": 2.97,
+     "antecedencia_efetiva_h": 2.84,
      "status": "ok",
      "disponivel": true
     },
@@ -265,7 +265,7 @@
      "hora_alvo": "2026-12-12T18:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 249.0,
-     "antecedencia_efetiva_h": 2.97,
+     "antecedencia_efetiva_h": 2.84,
      "status": "ok",
      "disponivel": true
     },
@@ -280,7 +280,7 @@
      "hora_alvo": "2026-12-12T18:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 230.2,
-     "antecedencia_efetiva_h": 2.97,
+     "antecedencia_efetiva_h": 2.84,
      "faixa_incerteza": {
       "min_cm": 188,
       "max_cm": 273,
@@ -301,7 +301,7 @@
      "hora_alvo": "2026-12-12T18:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 231.6,
-     "antecedencia_efetiva_h": 2.97,
+     "antecedencia_efetiva_h": 2.84,
      "faixa_incerteza": {
       "min_cm": 174,
       "max_cm": 290,
@@ -322,7 +322,7 @@
      "hora_alvo": "2026-12-12T18:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 230.0,
-     "antecedencia_efetiva_h": 2.97,
+     "antecedencia_efetiva_h": 2.84,
      "faixa_incerteza": {
       "min_cm": 167,
       "max_cm": 294,
@@ -343,7 +343,7 @@
      "hora_alvo": "2026-12-12T18:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 256.1,
-     "antecedencia_efetiva_h": 2.97,
+     "antecedencia_efetiva_h": 2.84,
      "faixa_incerteza": {
       "min_cm": 190,
       "max_cm": 322,
@@ -364,7 +364,7 @@
      "hora_alvo": "2026-12-12T18:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 255.5,
-     "antecedencia_efetiva_h": 2.97,
+     "antecedencia_efetiva_h": 2.84,
      "faixa_incerteza": {
       "min_cm": 181,
       "max_cm": 330,
@@ -391,7 +391,7 @@
     "hora_alvo": "2026-12-12T19:00",
     "nivel_base_cm": 273.0,
     "nivel_previsto_cm": 223.2,
-    "antecedencia_efetiva_h": 3.97,
+    "antecedencia_efetiva_h": 3.84,
     "faixa_incerteza": {
      "min_cm": 181,
      "max_cm": 265,
@@ -414,7 +414,7 @@
      "hora_alvo": "2026-12-12T19:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 223.2,
-     "antecedencia_efetiva_h": 3.97,
+     "antecedencia_efetiva_h": 3.84,
      "faixa_incerteza": {
       "min_cm": 181,
       "max_cm": 265,
@@ -468,7 +468,7 @@
     "hora_alvo": "2026-12-12T22:00",
     "nivel_base_cm": 273.0,
     "nivel_previsto_cm": 241.9,
-    "antecedencia_efetiva_h": 6.97,
+    "antecedencia_efetiva_h": 6.84,
     "faixa_incerteza": {
      "min_cm": 139,
      "max_cm": 344,
@@ -491,7 +491,7 @@
      "hora_alvo": "2026-12-12T22:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 259.9,
-     "antecedencia_efetiva_h": 6.97,
+     "antecedencia_efetiva_h": 6.84,
      "faixa_incerteza": {
       "min_cm": 115,
       "max_cm": 405,
@@ -512,7 +512,7 @@
      "hora_alvo": "2026-12-12T22:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 201.8,
-     "antecedencia_efetiva_h": 6.97,
+     "antecedencia_efetiva_h": 6.84,
      "faixa_incerteza": {
       "min_cm": 80,
       "max_cm": 323,
@@ -560,7 +560,7 @@
      "hora_alvo": "2026-12-12T22:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 241.9,
-     "antecedencia_efetiva_h": 6.97,
+     "antecedencia_efetiva_h": 6.84,
      "faixa_incerteza": {
       "min_cm": 139,
       "max_cm": 344,
@@ -580,7 +580,7 @@
      "hora_alvo": "2026-12-12T22:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 237.0,
-     "antecedencia_efetiva_h": 6.97,
+     "antecedencia_efetiva_h": 6.84,
      "status": "ok",
      "disponivel": true
     },
@@ -594,7 +594,7 @@
      "hora_alvo": "2026-12-12T22:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 227.1,
-     "antecedencia_efetiva_h": 6.97,
+     "antecedencia_efetiva_h": 6.84,
      "status": "ok",
      "disponivel": true
     },
@@ -608,7 +608,7 @@
      "hora_alvo": "2026-12-12T22:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 281.2,
-     "antecedencia_efetiva_h": 6.97,
+     "antecedencia_efetiva_h": 6.84,
      "status": "ok",
      "disponivel": true
     },
@@ -622,7 +622,7 @@
      "hora_alvo": "2026-12-12T22:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 232.0,
-     "antecedencia_efetiva_h": 6.97,
+     "antecedencia_efetiva_h": 6.84,
      "status": "ok",
      "disponivel": true
     },
@@ -652,7 +652,7 @@
      "hora_alvo": "2026-12-12T22:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 266.5,
-     "antecedencia_efetiva_h": 6.97,
+     "antecedencia_efetiva_h": 6.84,
      "faixa_incerteza": {
       "min_cm": 147,
       "max_cm": 386,
@@ -672,7 +672,7 @@
      "hora_alvo": "2026-12-12T22:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 276.2,
-     "antecedencia_efetiva_h": 6.97,
+     "antecedencia_efetiva_h": 6.84,
      "status": "ok",
      "disponivel": true
     },
@@ -686,7 +686,7 @@
      "hora_alvo": "2026-12-12T22:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 254.5,
-     "antecedencia_efetiva_h": 6.97,
+     "antecedencia_efetiva_h": 6.84,
      "status": "ok",
      "disponivel": true
     },
@@ -701,7 +701,7 @@
      "hora_alvo": "2026-12-12T22:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 195.1,
-     "antecedencia_efetiva_h": 6.97,
+     "antecedencia_efetiva_h": 6.84,
      "faixa_incerteza": {
       "min_cm": 69,
       "max_cm": 321,
@@ -722,7 +722,7 @@
      "hora_alvo": "2026-12-12T22:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 265.9,
-     "antecedencia_efetiva_h": 6.97,
+     "antecedencia_efetiva_h": 6.84,
      "faixa_incerteza": {
       "min_cm": 120,
       "max_cm": 412,
@@ -743,7 +743,7 @@
      "hora_alvo": "2026-12-12T22:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 235.2,
-     "antecedencia_efetiva_h": 6.97,
+     "antecedencia_efetiva_h": 6.84,
      "faixa_incerteza": {
       "min_cm": 83,
       "max_cm": 388,
@@ -764,7 +764,7 @@
      "hora_alvo": "2026-12-12T22:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 240.7,
-     "antecedencia_efetiva_h": 6.97,
+     "antecedencia_efetiva_h": 6.84,
      "faixa_incerteza": {
       "min_cm": 106,
       "max_cm": 375,
@@ -785,7 +785,7 @@
      "hora_alvo": "2026-12-12T22:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 268.9,
-     "antecedencia_efetiva_h": 6.97,
+     "antecedencia_efetiva_h": 6.84,
      "faixa_incerteza": {
       "min_cm": 99,
       "max_cm": 439,
@@ -812,7 +812,7 @@
     "hora_alvo": "2026-12-12T23:00",
     "nivel_base_cm": 273.0,
     "nivel_previsto_cm": 193.4,
-    "antecedencia_efetiva_h": 7.97,
+    "antecedencia_efetiva_h": 7.84,
     "faixa_incerteza": {
      "min_cm": 38,
      "max_cm": 349,
@@ -835,7 +835,7 @@
      "hora_alvo": "2026-12-12T23:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 193.4,
-     "antecedencia_efetiva_h": 7.97,
+     "antecedencia_efetiva_h": 7.84,
      "faixa_incerteza": {
       "min_cm": 38,
       "max_cm": 349,
@@ -893,7 +893,7 @@
     "hora_alvo": "2026-12-13T02:00",
     "nivel_base_cm": 273.0,
     "nivel_previsto_cm": 254.5,
-    "antecedencia_efetiva_h": 10.97,
+    "antecedencia_efetiva_h": 10.84,
     "faixa_incerteza": {
      "min_cm": 99,
      "max_cm": 410,
@@ -947,7 +947,7 @@
      "hora_alvo": "2026-12-13T02:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 254.5,
-     "antecedencia_efetiva_h": 10.97,
+     "antecedencia_efetiva_h": 10.84,
      "faixa_incerteza": {
       "min_cm": 99,
       "max_cm": 410,
@@ -967,7 +967,7 @@
      "hora_alvo": "2026-12-13T02:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 252.3,
-     "antecedencia_efetiva_h": 10.97,
+     "antecedencia_efetiva_h": 10.84,
      "status": "ok",
      "disponivel": true
     },
@@ -981,7 +981,7 @@
      "hora_alvo": "2026-12-13T02:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 255.0,
-     "antecedencia_efetiva_h": 10.97,
+     "antecedencia_efetiva_h": 10.84,
      "status": "ok",
      "disponivel": true
     },
@@ -995,7 +995,7 @@
      "hora_alvo": "2026-12-13T02:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 256.4,
-     "antecedencia_efetiva_h": 10.97,
+     "antecedencia_efetiva_h": 10.84,
      "status": "ok",
      "disponivel": true
     },
@@ -1009,7 +1009,7 @@
      "hora_alvo": "2026-12-13T02:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 253.6,
-     "antecedencia_efetiva_h": 10.97,
+     "antecedencia_efetiva_h": 10.84,
      "status": "ok",
      "disponivel": true
     },
@@ -1041,7 +1041,7 @@
      "hora_alvo": "2026-12-13T02:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 274.4,
-     "antecedencia_efetiva_h": 10.97,
+     "antecedencia_efetiva_h": 10.84,
      "faixa_incerteza": {
       "min_cm": 94,
       "max_cm": 455,
@@ -1061,7 +1061,7 @@
      "hora_alvo": "2026-12-13T02:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 287.3,
-     "antecedencia_efetiva_h": 10.97,
+     "antecedencia_efetiva_h": 10.84,
      "status": "ok",
      "disponivel": true
     },
@@ -1075,7 +1075,7 @@
      "hora_alvo": "2026-12-13T02:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 258.5,
-     "antecedencia_efetiva_h": 10.97,
+     "antecedencia_efetiva_h": 10.84,
      "status": "ok",
      "disponivel": true
     },
@@ -1090,7 +1090,7 @@
      "hora_alvo": "2026-12-13T02:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 209.9,
-     "antecedencia_efetiva_h": 10.97,
+     "antecedencia_efetiva_h": 10.84,
      "faixa_incerteza": {
       "min_cm": 9,
       "max_cm": 411,
@@ -1111,7 +1111,7 @@
      "hora_alvo": "2026-12-13T02:00",
      "nivel_base_cm": 273.0,
      "nivel_previsto_cm": 282.2,
-     "antecedencia_efetiva_h": 10.97,
+     "antecedencia_efetiva_h": 10.84,
      "faixa_incerteza": {
       "min_cm": 78,
       "max_cm": 486,
