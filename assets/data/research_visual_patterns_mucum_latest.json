@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-12T15:21:58Z",
+  "generated_at_utc": "2026-12-12T15:30:20Z",
   "location": "mucum",
   "source_quality": {
     "probability": {
       "state": "stale",
       "generated_at_utc": "2026-08-25T14:31:46.621445+00:00",
-      "age_hours": 2616.8366483694444,
+      "age_hours": 2616.9760141486113,
       "max_age_hours": 36.0
     }
   },
