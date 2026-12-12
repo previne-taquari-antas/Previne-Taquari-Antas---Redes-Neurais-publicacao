@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-12T17:54:10Z",
+  "generated_at_utc": "2026-12-12T18:02:18Z",
   "location": "santa_tereza",
   "station_name": "Santa Tereza",
   "threshold_cm": 1500.0,
@@ -114,9 +114,9 @@
   "horizons": [
     {
       "hours": 24,
-      "ifs_mean_mm": 8.61,
-      "ifs_max_mm": 11.47,
-      "point_mm": 10.55,
+      "ifs_mean_mm": 8.33,
+      "ifs_max_mm": 11.64,
+      "point_mm": 11.28,
       "rna_score_percent": null,
       "probability_percent": null,
       "decision": null,
@@ -124,9 +124,9 @@
     },
     {
       "hours": 48,
-      "ifs_mean_mm": 16.14,
-      "ifs_max_mm": 19.28,
-      "point_mm": 20.37,
+      "ifs_mean_mm": 17.0,
+      "ifs_max_mm": 21.15,
+      "point_mm": 20.97,
       "rna_score_percent": null,
       "probability_percent": null,
       "decision": null,
@@ -134,9 +134,9 @@
     },
     {
       "hours": 72,
-      "ifs_mean_mm": 41.69,
-      "ifs_max_mm": 45.36,
-      "point_mm": 46.81,
+      "ifs_mean_mm": 42.25,
+      "ifs_max_mm": 45.81,
+      "point_mm": 51.18,
       "rna_score_percent": null,
       "probability_percent": null,
       "decision": null,
@@ -144,9 +144,9 @@
     },
     {
       "hours": 120,
-      "ifs_mean_mm": 48.48,
-      "ifs_max_mm": 52.94,
-      "point_mm": 52.07,
+      "ifs_mean_mm": 47.87,
+      "ifs_max_mm": 52.14,
+      "point_mm": 51.87,
       "rna_score_percent": null,
       "probability_percent": null,
       "decision": null,
@@ -154,9 +154,9 @@
     },
     {
       "hours": 168,
-      "ifs_mean_mm": 48.48,
-      "ifs_max_mm": 52.94,
-      "point_mm": 52.07,
+      "ifs_mean_mm": 47.87,
+      "ifs_max_mm": 52.14,
+      "point_mm": 51.87,
       "rna_score_percent": null,
       "probability_percent": null,
       "decision": null,
@@ -252,13 +252,13 @@
     "probability": {
       "state": "stale",
       "generated_at_utc": "2026-08-27T12:30:06.236870+00:00",
-      "age_hours": 2573.401057783889,
+      "age_hours": 2573.536646076944,
       "max_age_hours": 36.0
     },
     "weather": {
       "state": "fresh",
-      "generated_at_utc": "2026-12-12T17:53:50Z",
-      "age_hours": 0.0055680255555555554,
+      "generated_at_utc": "2026-12-12T18:02:06Z",
+      "age_hours": 0.003378540833333333,
       "max_age_hours": 30.0
     }
   },
