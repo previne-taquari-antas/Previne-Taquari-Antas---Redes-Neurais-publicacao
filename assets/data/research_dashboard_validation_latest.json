@@ -2,11 +2,11 @@
   "schema_version": 1,
   "status": "DEGRADED",
   "research_only": true,
-  "checked_reference_utc": "2026-12-12T21:18:16Z",
+  "checked_reference_utc": "2026-12-12T21:27:47Z",
   "feeds": {
     "weather": {
-      "generated_at_utc": "2026-12-12T21:17:58Z",
-      "sha256": "9cf181e8d3adfb2c53755f81dccf4fdaa9b5a9e3e2e34fee44de82e56045a8e0",
+      "generated_at_utc": "2026-12-12T21:27:29Z",
+      "sha256": "fb398d1b3bba712084a1f8e8ef306331240e5ec012fd1235f558e7c0a0c62c09",
       "horizons": [
         24,
         48,
@@ -23,8 +23,8 @@
       }
     },
     "weather_santa_tereza": {
-      "generated_at_utc": "2026-12-12T21:18:16Z",
-      "sha256": "0a5aed9e134042be6e6dc3cb4675858f822b41895e2b28b73864868bfb19fd3e",
+      "generated_at_utc": "2026-12-12T21:27:47Z",
+      "sha256": "003f236397ea6751f1d75e22068d9514404b5a236ed07e79cb53736e7725aa44",
       "horizons": [
         24,
         48,
@@ -60,8 +60,8 @@
   },
   "binary_decisions": {
     "mucum": {
-      "generated_at_utc": "2026-12-12T21:18:29Z",
-      "sha256": "c051fe1e53838c18fdcb5d0f42d192cfc69dbeeed67eb2903912b67463b2f549",
+      "generated_at_utc": "2026-12-12T21:28:03Z",
+      "sha256": "02a7f5adac70149bec258ae4b7066d16bac3c0acc5e282377eb4fdc4c5b373fb",
       "horizons": [
         24,
         48,
@@ -74,8 +74,8 @@
       "source_state": "STALE"
     },
     "santa_tereza": {
-      "generated_at_utc": "2026-12-12T21:18:29Z",
-      "sha256": "6aa6e35c0ff0a343618bf19b2b8311ca72ae934fffe009bd3acd297974400f5e",
+      "generated_at_utc": "2026-12-12T21:28:03Z",
+      "sha256": "0af14b1bf641ee9a133ace9e3444e9ca30342e753d1e9ee7c1b59593e4e14c9d",
       "horizons": [
         24,
         48,
@@ -90,8 +90,8 @@
   },
   "visual_patterns": {
     "mucum": {
-      "generated_at_utc": "2026-12-12T21:18:29Z",
-      "sha256": "eb3a8f3d759671990ba641aa09aa481096d315d69db052dccf54b735d5ca05fe",
+      "generated_at_utc": "2026-12-12T21:28:03Z",
+      "sha256": "6fb53aeca58b7c28f6b864db1ec78d09b51192a975cc4745211918c9f58ace33",
       "horizons": [
         24,
         48,
@@ -109,8 +109,8 @@
       ]
     },
     "santa_tereza": {
-      "generated_at_utc": "2026-12-12T21:18:30Z",
-      "sha256": "c6be9f446ecbc59535955861c98b8317f99bfb37cb32af1c89189db9808a32a7",
+      "generated_at_utc": "2026-12-12T21:28:04Z",
+      "sha256": "99bee90a549525e51aff0932dd9b42d09d77ec4215bbc5fbc67fdf4769a72a64",
       "horizons": [
         24,
         48,
@@ -160,8 +160,8 @@
   },
   "basin_research": {
     "file": "research_basin_screening_latest.json",
-    "sha256": "f75b44b57ab8cfd2ee948d0c64a34abce9c5965367242177d65b7cc60cf05a30",
-    "generated_at_utc": "2026-12-12T21:18:30Z",
+    "sha256": "4b5921d2777ba216dfe339574e371095367efc927e3d9a01dc77939bbd153b64",
+    "generated_at_utc": "2026-12-12T21:28:04Z",
     "stations": [
       "mucum",
       "santa_tereza"
