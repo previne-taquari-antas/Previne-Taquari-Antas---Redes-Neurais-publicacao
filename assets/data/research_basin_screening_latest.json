@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "feed_type": "basin_overflow_research_context",
-  "generated_at_utc": "2026-12-12T17:36:11Z",
+  "generated_at_utc": "2026-12-12T17:41:32Z",
   "research_only": true,
   "official_alert": false,
   "status": "research_screening_with_explicit_data_gates",
@@ -182,7 +182,7 @@
       "current": {
         "level_cm": 265.0,
         "observed_at_utc": "2026-12-12T16:45:00Z",
-        "age_hours": 0.85,
+        "age_hours": 0.94,
         "state": "fresh",
         "source": "ANA/SGB · estação 86472600",
         "change_24h_cm": null,
@@ -327,12 +327,12 @@
       "live_feed": {
         "status": "ok",
         "generated_at_utc": "2026-12-12T16:00:00Z",
-        "consulted_at_utc": "2026-12-12T17:31:47Z",
-        "age_hours": 0.07,
+        "consulted_at_utc": "2026-12-12T17:36:07Z",
+        "age_hours": 0.09,
         "state": "fresh"
       },
       "forecast": {
-        "generated_at_utc": "2026-12-12T17:36:03Z",
+        "generated_at_utc": "2026-12-12T17:41:23Z",
         "age_hours": 0.0,
         "state": "current_window",
         "provider": "ECMWF IFS via Open-Meteo; ECMWF Open Data direto para auditoria",
@@ -368,7 +368,7 @@
             "decision": null,
             "source": "NOAA NODD / GEFS",
             "generated_at_utc": "2026-08-27T12:30:06.236870+00:00",
-            "age_hours": 2573.1,
+            "age_hours": 2573.19,
             "state": "stale",
             "calibration_status": "calibrated_for_declared_source",
             "usable_as_current_probability": false,
@@ -408,7 +408,7 @@
             "decision": null,
             "source": "NOAA NODD / GEFS",
             "generated_at_utc": "2026-08-27T12:30:06.236870+00:00",
-            "age_hours": 2573.1,
+            "age_hours": 2573.19,
             "state": "stale",
             "calibration_status": "calibrated_for_declared_source",
             "usable_as_current_probability": false,
@@ -448,7 +448,7 @@
             "decision": null,
             "source": "NOAA NODD / GEFS",
             "generated_at_utc": "2026-08-27T12:30:06.236870+00:00",
-            "age_hours": 2573.1,
+            "age_hours": 2573.19,
             "state": "stale",
             "calibration_status": "calibrated_for_declared_source",
             "usable_as_current_probability": false,
@@ -488,7 +488,7 @@
             "decision": null,
             "source": "NOAA NODD / GEFS",
             "generated_at_utc": "2026-08-27T12:30:06.236870+00:00",
-            "age_hours": 2573.1,
+            "age_hours": 2573.19,
             "state": "stale",
             "calibration_status": "calibrated_for_declared_source",
             "usable_as_current_probability": false,
@@ -528,7 +528,7 @@
             "decision": null,
             "source": "NOAA NODD / GEFS",
             "generated_at_utc": "2026-08-27T12:30:06.236870+00:00",
-            "age_hours": 2573.1,
+            "age_hours": 2573.19,
             "state": "stale",
             "calibration_status": "calibrated_for_declared_source",
             "usable_as_current_probability": false,
@@ -616,11 +616,11 @@
           "no_local_soil_sensor"
         ],
         "source_hashes": {
-          "weather": "576f37ad96d780a6eef1c6a639a5f2508e23379b2f439d432a870a8c8acca4d9",
-          "pattern": "b88d25c61248027043431c80cffcee49e2bb94c99bca2ac862ba073d07bf6714",
+          "weather": "35cfbd60bc9845953f5df7fa64300ad8ed94a3d1f6a4d90932c8d2a8dd0e5ea9",
+          "pattern": "c099ef863313fd66e203ad18e0daed1ce1a47fddfbf1d1ae8a86f8b8a5afab00",
           "probability": "d8a03619d0f3ce947124287eb9cbb42308e90d46e96fec5da0a68a544d7a8607",
-          "binary": "9014a0dd74b7a2ce1d7e7822fef1ff618159296a579411be72c2e5c060c51d7a",
-          "live": "a14020fb9ab9bb58a306e9f1e7cf65eb2f6f32e89e8a086ede996bcc684a6b52"
+          "binary": "c8f6333ca2156e2e6a9fd50f8084fb1c8fc49fd748ad96aa46e5e4efb7771728",
+          "live": "a6fd8d47317d8a156ad6136b4b336196b9f3f200855ee6f89218f82931a85036"
         }
       },
       "sources": {
@@ -642,7 +642,7 @@
       "current": {
         "level_cm": 269.0,
         "observed_at_utc": "2026-12-12T17:15:00Z",
-        "age_hours": 0.35,
+        "age_hours": 0.44,
         "state": "fresh",
         "source": "ANA/SGB · estação 86510000",
         "change_24h_cm": null,
@@ -768,12 +768,12 @@
       "live_feed": {
         "status": "ok - atencao: base da RNA 1.6h anterior a telemetria recente; aguardando conjunto completo de entradas na mesma hora cheia",
         "generated_at_utc": "2026-12-12T16:00:00Z",
-        "consulted_at_utc": "2026-12-12T17:33:58Z",
-        "age_hours": 0.04,
+        "consulted_at_utc": "2026-12-12T17:37:51Z",
+        "age_hours": 0.06,
         "state": "fresh"
       },
       "forecast": {
-        "generated_at_utc": "2026-12-12T17:35:53Z",
+        "generated_at_utc": "2026-12-12T17:41:13Z",
         "age_hours": 0.01,
         "state": "current_window",
         "provider": "ECMWF IFS via Open-Meteo",
@@ -811,7 +811,7 @@
             "decision": null,
             "source": "NOAA GEFS/NODD same-cell spatial proxy",
             "generated_at_utc": "2026-08-25T14:31:46.621445+00:00",
-            "age_hours": 2619.07,
+            "age_hours": 2619.16,
             "state": "stale",
             "calibration_status": "experimental_uncalibrated",
             "usable_as_current_probability": false,
@@ -853,7 +853,7 @@
             "decision": null,
             "source": "NOAA GEFS/NODD same-cell spatial proxy",
             "generated_at_utc": "2026-08-25T14:31:46.621445+00:00",
-            "age_hours": 2619.07,
+            "age_hours": 2619.16,
             "state": "stale",
             "calibration_status": "experimental_uncalibrated",
             "usable_as_current_probability": false,
@@ -895,7 +895,7 @@
             "decision": null,
             "source": "NOAA GEFS/NODD same-cell spatial proxy",
             "generated_at_utc": "2026-08-25T14:31:46.621445+00:00",
-            "age_hours": 2619.07,
+            "age_hours": 2619.16,
             "state": "stale",
             "calibration_status": "experimental_uncalibrated",
             "usable_as_current_probability": false,
@@ -937,7 +937,7 @@
             "decision": null,
             "source": "NOAA GEFS/NODD same-cell spatial proxy",
             "generated_at_utc": "2026-08-25T14:31:46.621445+00:00",
-            "age_hours": 2619.07,
+            "age_hours": 2619.16,
             "state": "stale",
             "calibration_status": "experimental_uncalibrated",
             "usable_as_current_probability": false,
@@ -979,7 +979,7 @@
             "decision": null,
             "source": "NOAA GEFS/NODD same-cell spatial proxy",
             "generated_at_utc": "2026-08-25T14:31:46.621445+00:00",
-            "age_hours": 2619.07,
+            "age_hours": 2619.16,
             "state": "stale",
             "calibration_status": "experimental_uncalibrated",
             "usable_as_current_probability": false,
@@ -1059,11 +1059,11 @@
           "no_local_soil_sensor"
         ],
         "source_hashes": {
-          "weather": "3ea7cfcd101c7eb0b3beb72fd8c1db176c4a3a13a29087010849d7018f3d8b80",
-          "pattern": "9175ec6a48f23488869882b1bfcc54cfe1a7460ed7b4453a0bcf16cfc522307c",
+          "weather": "5481e58d4ada32f771e4e5c56a6acfbd611740c74bf2bbdd93d3b2ba920a5444",
+          "pattern": "fbf1a89d787c08b0359d525151541f49a6f58525b681f9b03473aafecc6efa66",
           "probability": "ce9780b6c6bc23ff903f42da102233155d1627af220d7c1d376df631094c0ce0",
-          "binary": "d84367227ab5d9e64e7597c1a3a763ed1f363457019f6a0f3983ed9af4557bc8",
-          "live": "609f2f7d352a61462c2464e8d13d9b1df03f8d60186b980ce6e8b6b580ae5376"
+          "binary": "cfbe3cd1b3ce5a5832e70a9878e3f92dc8372fd9e034b5d37126d139bac7153e",
+          "live": "1f7bd3fa44d2b4536dfee21bb4f6669c98b6696914cd43db9a2a1dc5f2ef12d3"
         }
       },
       "sources": {
